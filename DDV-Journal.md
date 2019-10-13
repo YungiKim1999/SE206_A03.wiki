@@ -36,7 +36,7 @@ Denise sent the following screenshots to Daniel as a suggestion for how audio cr
 
 ***
 
-### **12/09/2019 - Play Page Finished**
+### **12/09/2019 - Play Page Feedback**
 
 Daniel asked Denise to give feedback on the Play page.
 
@@ -46,7 +46,7 @@ We also agreed to have video Play and Delete on the same page. We continued work
 
 ***
 
-### **21/09/2019**
+### **21/09/2019 - Play Page Finished**
 
 Daniel had finished Play page completely and merged this with Master. Perfect, it looked really good.
 
@@ -58,13 +58,13 @@ Daniel was going to start working on Flickr Image Download. He knew there would 
 
 ***
 
-### **23/09/2019**
+### **23/09/2019 - Lots of Features Finished, ffmpeg Start**
 
 Audio file merge was finished. Daniel "Absolute Legend" Kim had already finished the Flickr download and just needed to make it work concurrently. Denise agreed to make the ffmpeg creation commands. ffmpeg shouldn't be too hard: Daniel was going to implement flickr to dump images in a "downloads" folder, and Denise just needed to make a command that made a slideshow out of those images.
 
 ***
 
-### **24/09/2019**
+### **24/09/2019 - Some Ideas for Improvement**
 
 Daniel had some ideas on how to improve the Creation Making Steps: he didn't want text editing, text selection, audio creation, and audio preview all on the same page. It was cluttered and a bit confusing:
 
@@ -74,7 +74,7 @@ Denise completely agreed, but was also hesitant to make large design changes for
 
 ***
 
-### **26/09/2019**
+### **26/09/2019 - Bugs!!**
 
 Submittable code uploaded to GitHub. We knew that no matter was changes we made from that point forward, we had something to submit for the due date.
 
@@ -82,11 +82,13 @@ We discovered a a few bugs with ffmpeg: it doesn't display the last two images a
 
 ***
 
-### **29/09/2019**
+### **29/09/2019 - Assignment 3 Finished! Yay**
 
-Finished! Pretty much. We just needed to rigorously test the submission .jar and practice our presentation. Look how cool the creations look! We planned to meet up at University on the 30th to practice our presentation.
+Finished! Pretty much. We just needed to rigorously test the submission .jar and practice our presentation. Look how cool the creations look! 
 
-_After presentation:_ The presentation went really well! I think Nasser appreciated how prepared and rehearsed we were.
+![](https://puu.sh/ErZ2d/eef813c5ca.png)
+
+We planned to meet up at University on the 30th to practice our presentation. _After presentation:_ The presentation went really well! I think Nasser appreciated how prepared and rehearsed we were.
 
 ***
 
@@ -96,7 +98,7 @@ The in-lecture design meetings really changed our outlook on this whole project.
 
 ***
 
-![](https://puu.sh/ErYSd/5b856d1cde.png)
+![](https://puu.sh/ErYZV/1cc6fac456.png)
 
 
 
