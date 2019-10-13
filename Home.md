@@ -8,7 +8,7 @@ This Wiki is the main source of documentation for this VARPedia project.
 
 [The Story of DDV](https://github.com/YungiKim1999/SE206_A03/wiki/About-VARPedia)
 
-Why did we built it, what does it do, and who is it for?
+Journal-esque documentation of our project process.
 
 ***
 
