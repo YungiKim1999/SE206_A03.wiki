@@ -6,7 +6,7 @@ This Wiki is the main source of documentation for this VARPedia project.
 
 ## Quick Navigation
 
-[The Story of DDV](https://github.com/YungiKim1999/SE206_A03/wiki/About-VARPedia)
+[The Story of DDV](https://github.com/YungiKim1999/SE206_A03/wiki/DDV-Journal)
 
 Journal-esque documentation of our project process.
 
