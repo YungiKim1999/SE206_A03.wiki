@@ -76,9 +76,27 @@ Denise completely agreed, but was also hesitant to make large design changes for
 
 ### **26/09/2019**
 
-_Submittable_ code uploaded to GitHub. We knew that no matter was changes we made from that point forward, we had something to submit for the due date.
+Submittable code uploaded to GitHub. We knew that no matter was changes we made from that point forward, we had something to submit for the due date.
 
+We discovered a a few bugs with ffmpeg: it doesn't display the last two images and if only two images are selected, only one is shown. Luckily, a few people in the class were having the same issue so Denise was able to hunt around for a fix.
 
+***
+
+### **29/09/2019**
+
+Finished! Pretty much. We just needed to rigorously test the submission .jar and practice our presentation. Look how cool the creations look! We planned to meet up at University on the 30th to practice our presentation.
+
+_After presentation:_ The presentation went really well! I think Nasser appreciated how prepared and rehearsed we were.
+
+***
+
+### **3/10/2019 - Assignment 4/Final Project Start**
+
+The in-lecture design meetings really changed our outlook on this whole project. Up until now, we were focused on creating a Creation Maker and a Creation Player. But, we realise now that this is meant to be a learning resource, and we need to change some of our design features to reflect that. Our target audience is ESOL students, so we need to really think about the experience these users will have when using  our app and whether it helps them learn the English language.
+
+***
+
+![](https://puu.sh/ErYSd/5b856d1cde.png)
 
 
 
