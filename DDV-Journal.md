@@ -1,4 +1,5 @@
 **09/09/2019 - First Meeting**
+
 In-person meeting at University during the mid-semester break. 
 
 We reviewed our Assignment 2 submissions and the two different design approaches we had: Daniel's project consisted of mainly pop-up screens where the user entered information while Denise's project had single scenes with lots of fields to fill in. We decided to stick with a scene-based design and use Denise's project as the base. 
