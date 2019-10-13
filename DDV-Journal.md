@@ -1,31 +1,82 @@
-**09/09/2019 - First Meeting**
-
-In-person meeting at University during the mid-semester break. 
+### **09/09/2019 - First Meeting at University**
 
 We reviewed our Assignment 2 submissions and the two different design approaches we had: Daniel's project consisted of mainly pop-up screens where the user entered information while Denise's project had single scenes with lots of fields to fill in. We decided to stick with a scene-based design and use Denise's project as the base. 
 
-**Tools** We decided to use Scenebuilder and FXML files for JavaFX. Daniel was working off a Ubuntu boot while Denise had VirtualBox. This meant all pre-submission testing was to be done on Denise's setup.
+**Tools:** We decided to use Scenebuilder and FXML files for JavaFX. Daniel was working off a Ubuntu boot while Denise had VirtualBox. This meant all pre-submission testing was to be done on Denise's setup.
 
 Both of us preferred to work from home, so it was agreed that most communication would occur through Facebook Messenger.
 
 We looked at the assignment specifications. There was some confusion over how creating, previewing, and combining audio files was going to work. No real conclusion was reached during this meeting but we discussed different ideas.
 
 Meeting conclusion and Task Allocation: 
-Daniel 
+
+**Daniel**
 * Set up the Github Repo (the one you're in right now!) 
 * Watch some Scenebuilder tutorials
 * Create the embedded video player screen
-Denise
+
+**Denise**
 * Watch some Github tutorials
 * Work on Text Editing/Selection and Audio Creation (send some design ideas to Daniel)
 
-**11/09/2019 - Some Small Issues and Design Ideas**
+***
 
-Some small teething issues with the GitHub repository and setting up JavaFX/FXML, but these were resolved. 
+### **11/09/2019 - Some Small Issues and Design Ideas**
+
+We encountered some small teething issues with the GitHub repository and setting up JavaFX/FXML/Scenebuilder, but these were resolved.
 Denise created an "install extra Festival voices" script that worked on VirtualBox, but didn't work on Daniel's Ubuntu version. Denise would need to rethink how to make this more portable.... Nevermind, an updated version of VirtualBox with more voices was uploaded only hours later. Script was now useless and a waste of time.
 
-Denise sent the following screenshots to Daniel:
-![](https://imgur.com/a/GI61c4L)
+Denise sent the following screenshots to Daniel as a suggestion for how audio creation would work:
+
+![](https://puu.sh/ErX59/0f4393471a.png)
+
+![](https://puu.sh/ErX8H/3a3028c712.png)
+
+**Feedback from Daniel:** "Good and makes sense based on the specifications. However, it's a little bit confusing. Perhaps add some prompt text telling the user what to do." Easy, thanks Daniel :)
+
+***
+
+### **12/09/2019 - Play Page Finished**
+
+Daniel asked Denise to give feedback on the Play page.
+
+**Feedback from Denise** "Uh oh I'm getting Exceptions, what version of Java were you using? ... Nevermind IT WORKS! It looks really cool, good job! Perhaps the 'Main Menu' button should be on the left so it matches what I've done on my screens." Easy change.
+
+We also agreed to have video Play and Delete on the same page. We continued working on our two tasks (play page and audio creation) for the next week.
+
+***
+
+### **21/09/2019**
+
+Daniel had finished Play page completely and merged this with Master. Perfect, it looked really good.
+
+![](https://puu.sh/ErYL0/e0d89e4064.png)
+
+Denise was going to have audio creation and merging done by the next day.
+
+Daniel was going to start working on Flickr Image Download. He knew there would be a dropdown box with "select number of images" that would give him an integer. This meant he could get started even though Denise hadn't quite finished.
+
+***
+
+### **23/09/2019**
+
+Audio file merge was finished. Daniel "Absolute Legend" Kim had already finished the Flickr download and just needed to make it work concurrently. Denise agreed to make the ffmpeg creation commands. ffmpeg shouldn't be too hard: Daniel was going to implement flickr to dump images in a "downloads" folder, and Denise just needed to make a command that made a slideshow out of those images.
+
+***
+
+### **24/09/2019**
+
+Daniel had some ideas on how to improve the Creation Making Steps: he didn't want text editing, text selection, audio creation, and audio preview all on the same page. It was cluttered and a bit confusing:
+
+![](https://puu.sh/ErXSX/01b2df1d4a.png)
+
+Denise completely agreed, but was also hesitant to make large design changes for Assignment 3. We had the necessary functionality and we still have to fix some bugs, write our reports and make sure we had a .jar file to submit.
+
+***
+
+### **26/09/2019**
+
+_Submittable_ code uploaded to GitHub. We knew that no matter was changes we made from that point forward, we had something to submit for the due date.
 
 
 
