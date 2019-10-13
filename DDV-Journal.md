@@ -66,7 +66,7 @@ Audio file merge was finished. Daniel "Absolute Legend" Kim had already finished
 
 ### **24/09/2019 - Some Ideas for Improvement**
 
-Daniel had some ideas on how to improve the Creation Making Steps: he didn't want text editing, text selection, audio creation, and audio preview all on the same page. It was cluttered and a bit confusing:
+Daniel had some ideas on how to improve the Creation Making Steps: he didn't want text editing, text selection, audio creation, and audio preview all on the same page. It was cluttered, had too much text at the top, and a bit confusing:
 
 ![](https://puu.sh/ErXSX/01b2df1d4a.png)
 
